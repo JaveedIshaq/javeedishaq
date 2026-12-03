@@ -16,7 +16,7 @@ Senior Flutter engineer with **6+ years of Flutter** in production. I ship iOS a
 
 - 🌿 **[plantUSA](https://www.javeedishaq.com/projects/plantusa)**: AI plant identifier, live on the App Store and Google Play. Flutter + Supabase; a pgvector lookup cut identification from ~8 s to ~300 ms.
 - 🛡️ **[WarrantIQ](https://play.google.com/store/apps/details?id=space.alchemify.warrantiq)** (my own app): snap a receipt, AI reads the warranty. On-device reminders, claim PDFs and a home-screen widget.
-- 🏸 **[Kridaz](https://play.google.com/store/apps/details?id=com.kridaz.app)**: sports venue booking with Razorpay checkout. Double-booking blocked in the database.
+- 🚀 **[HuntKit](https://hunt-kit.netlify.app/)** (side project): a live RAG app on NestJS, PostgreSQL/pgvector and Next.js, with every AI run logged.
 - 🔭 **Product Engineer (Flutter, Full-Stack)** at Crunch Africa (remote), plus freelance Flutter work through [Alchemify Space](https://www.alchemifyspace.com)
 - 📱 **Earlier:** Hide Me Please (NFT membership app, 10k+ users, 4.8★) at Hyperhire · Stack Overflow 7.2K+ reputation in Dart & Flutter, 5M+ people reached
 - 🤝 **Open to:** remote Flutter roles and contracts
